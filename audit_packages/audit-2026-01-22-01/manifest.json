@@ -1,0 +1,15 @@
+﻿{
+  "package_id": "audit-2026-01-22-01",
+  "issued": "2026-01-22",
+  "timezone": "Asia/Tokyo",
+  "files": [
+    { "path": "audit_packages/audit-2026-01-22-01/SSoT_en.txt", "sha": null },
+    { "path": "audit_packages/audit-2026-01-22-01/SSoT_ja.txt", "sha": null },
+    { "path": "audit_packages/audit-2026-01-22-01/audit_summary.txt", "sha": null },
+    { "path": "audit_packages/audit-2026-01-22-01/manifest.json", "sha": null }
+  ],
+  "freeze": {
+    "sha_policy": "sha=null (manual or external hashing later)",
+    "notes": "Frozen package metadata"
+  }
+}

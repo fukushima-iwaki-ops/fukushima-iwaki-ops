@@ -1,0 +1,29 @@
+﻿Package: audit-2026-01-22-01
+Issued: 2026-01-22
+Timezone: Asia/Tokyo
+
+Scope (facts only):
+- Freeze package consists of exactly 4 files under:
+  audit_packages/audit-2026-01-22-01/
+  - SSoT_en.txt
+  - SSoT_ja.txt
+  - audit_summary.txt
+  - manifest.json
+
+Language policy (facts only):
+- Authoritative: English (en) and Japanese (ja).
+- No other language texts are included in this package.
+
+Change policy (facts only):
+- Text-only freeze.
+- No code changes.
+- No structural changes beyond adding this package directory and files.
+
+Manifest policy (facts only):
+- manifest.json uses sha = null for each file entry, intentionally.
+
+Tag/commit intent (facts only):
+- Intended commit message:
+  "Freeze SSoT package audit-2026-01-22-01 (text fixes only)"
+- Intended tag:
+  "SSoT-FROZEN-v2026.01.22-01"

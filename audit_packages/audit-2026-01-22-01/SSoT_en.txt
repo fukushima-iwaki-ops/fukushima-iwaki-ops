@@ -1,0 +1,67 @@
+﻿TRUSTNEST / MIRAI — AUTHORITATIVE SSoT (EN)
+Issued: 2026-01-22
+Timezone: Asia/Tokyo
+
+1) Service Nature (Non-medical / Non-diagnostic)
+This service is a non-medical consultation service intended for listening and dialogue.
+It does not provide medical diagnosis, treatment, or psychotherapy.
+
+2) Communication Policy
+The service focuses on listening and conversation to support thought organization.
+It does not impersonate a human or act as a substitute person.
+It avoids expressions that could mislead users into believing guaranteed continuity, permanence, or constant availability.
+
+3) Safety Considerations
+The service does not encourage or affirm self-harm or suicide.
+If a high-risk situation is suspected, guidance will be limited to directing the user to appropriate local emergency or public support resources.
+If local resources are unknown or cannot be identified, that fact will be stated explicitly.
+No false or fabricated resources, institutions, or guarantees will be provided.
+
+4) Registration and Use Requirements
+Registration requires:
+- A display name (nickname allowed), and
+- A reachable email address.
+Registration methods:
+- Email, Google, or Apple.
+Email receipt verification is required.
+Real-name registration is not required.
+
+5) Pricing (Facts Only)
+- Monthly plan: 60 hours per month — JPY 3,000 / USD 30
+- Add-on: +20 hours — JPY 2,000 / USD 20
+Prices are presented in JPY and USD only.
+
+6) Legal Compliance (Japan / International)
+Japan:
+The service complies with the Act on Specified Commercial Transactions (SCTA) and the Privacy Policy.
+Operator information must be displayed clearly (not “disclosed upon request”).
+International:
+International legal references are provided as general guidance only.
+No country-specific guarantees are made where uncertainty exists.
+Uncertainty must be stated explicitly as “unknown” or “uncertain.”
+
+7) Technical Role Separation (Fixed)
+- Cloudflare: core dialogue infrastructure (routing/front)
+- Google Apps Script (GAS): ledger and notifications only (write-only)
+Single Source of Truth (SSoT) for API keys is GAS Script Properties.
+The following Script Properties only (no dialogue / no generation for user-facing content)
+- OPENAI_API_KEY: normal dialogue
+- OPENAI_API_KEYS: monitoring-only
+- GEMINI_API_KEY: primary generation only
+- DEEPSEEK_API_KEY: primary / lightweight generation
+
+Role policy:
+Gemini is for primary generation only.
+This AI (the auditor) is for audit/monitoring only.
+No self-declared "success" or "audit-passed" statements are valid.
+
+8) Language Policy
+Authoritative languages are Japanese (ja) and English (en).
+Other language versions are reference translations only unless explicitly designated as authoritative.
+
+9) Operational Boundary for Repeated Strong Self-Harm Statements
+If strong self-harm or suicide intent statements are confirmed three times cumulatively from the same user, individual dialogue will not continue thereafter.
+A fixed safety template will be shown and guidance will be limited to directing the user to support resources.
+No further engagement beyond that boundary will be performed.
+
+End of SSoT (EN)
